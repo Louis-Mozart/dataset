@@ -4,7 +4,6 @@
 This project provides a lightweight **Persona Knowledge Base (KB)** built with **FastAPI** and **SQLite**.  
 It enables you to query persona descriptions stored in a local database, making it easy to retrieve and utilize them in experiments, chatbots, or other applications.
 
-
 ## Features
 - Store all personas from a folder into a single SQLite database (`personas.db`).
 - REST API to:
