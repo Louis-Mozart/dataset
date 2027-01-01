@@ -35,7 +35,7 @@ pip install -r requirements.txt
 
 ## Running the API
 
-Start the FastAPI server:
+Start the FastAPI server locally:
 
 ```bash
 uvicorn server:app --reload
